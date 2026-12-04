@@ -1,0 +1,2 @@
+Ordem dos arquivos: 01 a 10.
+Duração em ms: 80, 80, 160, 160, 80, 80, 160, 160, 80, 80.

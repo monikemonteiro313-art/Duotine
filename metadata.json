@@ -1,0 +1,6 @@
+{
+  "name": "Duotine: O Asilo das Sombras - Jogo 2D Estilo Fran Bow",
+  "description": "Aventura psicológica e sombria em 2D inspirada em Fran Bow. Alterne entre a realidade e o submundo surreal tomando as pílulas de Duotine para desvendar quebra-cabeças e encontrar o Senhor Meia-Noite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
